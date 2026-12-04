@@ -8,10 +8,11 @@ Background and design: `docs/recommendations.md`.
 - `students/<id>/profile.md`: stable facts (age, L1, goals, interests, constraints). Only change what the teacher or student said.
 - `students/<id>/progress.md`: per-skill CEFR estimates, dated, plus error patterns with counts and dates.
 - `students/<id>/sessions/YYYY-MM-DD.md`: one log per lesson.
+- `students/<id>/reviews/YYYY-MM.md`: periodic progress reviews.
 - `lessons/<id>/YYYY-MM-DD/`: generated plan and materials.
 - `curriculum/`: CEFR descriptors, age bands, L1 notes.
 - `templates/`: starting points for the files above.
-- `.claude/skills/`: `/new-student`, `/log-session`, `/plan-lesson`.
+- `.claude/skills/`: `/new-student`, `/log-session`, `/plan-lesson`, `/make-materials`, `/progress-review`, `/group-plan`.
 
 ## Rules
 - Use pseudonymous student ids (e.g. `s-001`) in file names and content. No surnames, contact details or other identifiers in this repo.
